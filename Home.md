@@ -6,7 +6,7 @@ about generating different favicon sizes and similar services in Lucy Linders [b
 
 .
 
-### The web service '[Favicon Grabber](https://favicongrabber.com)'
+### Web service '[Favicon Grabber](https://favicongrabber.com)'
 
 w/ API from Anton Gunov @ [Github](https://github.com/antongunov):
 
